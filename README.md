@@ -1,18 +1,25 @@
 # Dashboard de Vendas - Power BI
 
-Este projeto foi desenvolvido com o objetivo de praticar a construção de dashboards a partir de uma base de dados de vendas.
+Este projeto simula a análise de dados de vendas com o objetivo de gerar insights que apoiem a tomada de decisão.
 
-A proposta foi transformar dados já tratados em uma visualização clara, permitindo analisar o desempenho das vendas sob diferentes perspectivas.
+A partir de uma base de dados tratada previamente, foi desenvolvido um dashboard interativo no Power BI, permitindo visualizar o desempenho comercial sob diferentes perspectivas.
 
-## O que foi feito
+## Visão geral
 
-O dashboard apresenta:
+O dashboard foi estruturado para responder perguntas como:
 
-- Faturamento total
-- Vendas por cidade
-- Participação dos produtos nas vendas
+- Como está o faturamento total?
+- Quais cidades concentram maior volume de vendas?
+- Quais produtos têm maior participação no resultado?
+- Como o desempenho varia ao longo do tempo?
+
+## Principais análises
+
+- Comparação de faturamento entre cidades
+- Distribuição de vendas por produto
 - Evolução do faturamento ao longo do tempo
-- Filtro interativo por cidade
+- Identificação de padrões e possíveis variações mensais
+- Filtro interativo por cidade para análise segmentada
 
 ## Ferramentas utilizadas
 
@@ -23,15 +30,16 @@ O dashboard apresenta:
 
 ![Dashboard](dashboard.png)
 
-## Análise
+## Contexto dos dados
 
-A partir dos dados, foi possível observar diferenças relevantes entre as cidades em termos de faturamento, além da concentração de vendas em determinados produtos.  
-A visualização ao longo do tempo também permite identificar variações no desempenho.
+Os dados utilizados neste projeto foram tratados previamente em Python (Pandas), como parte de um fluxo completo de análise que envolve preparação e visualização.
 
-## Origem dos dados
+## Objetivo do projeto
 
-Os dados utilizados neste projeto foram tratados anteriormente em Python, utilizando a biblioteca Pandas.
+O foco deste trabalho foi praticar a construção de dashboards com uma abordagem mais analítica, buscando não apenas apresentar dados, mas facilitar a interpretação e geração de insights.
 
 ## Próximos passos
 
-A ideia é evoluir o dashboard com novos indicadores e melhorar a análise com mais possibilidades de filtragem.
+- Evoluir o dashboard com novos indicadores
+- Adicionar mais opções de segmentação
+- Expandir a análise com novas fontes de dados
